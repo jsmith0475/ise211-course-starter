@@ -1,0 +1,13 @@
+timestamp,location,type,value
+2027-02-15T08:00,Bed 3,temperature,18.5
+2027-02-15T08:00,Bed 3,soil moisture,41
+2027-02-15T08:00,Bed 3,humidity,62
+2027-02-15T09:00,Bed 3,temperature,21.0
+2027-02-15T09:00,Bed 3,soil moisture,39.5
+2027-02-15T09:00,Bed 3,humidity,
+
+2027-02-15T10:00,Bed 3,temperature,24.5
+2027-02-15T10:00,Bed 3,soil moisture,thirty-eight
+2027-02-15T10:00,Bed 3,humidity,58
+2027-02-15T11:00,Bed 3,temperature,26.0,extra
+2027-02-15T11:00,,humidity,55

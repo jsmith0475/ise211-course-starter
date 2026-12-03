@@ -1,0 +1,60 @@
+# Lab 01: A Greeting with Types
+
+**Session 2 · Week 1 · Due before Session 3** · Points: 100 (tests 50, documentation 30, predict-or-count 20)
+
+## What this lab is for
+The idea: **type.** Every value in C has a type, and the type decides what the value can hold and what an operation does to it. You'll write four small functions where choosing the wrong type gives a wrong answer that still compiles.
+
+## What you'll build
+A program that asks for your first name, your age and a friend's age, then prints:
+
+```
+Hello, Ada! Next year you will be 37.
+You have lived about 1135296000 seconds.
+The average of your two ages is 36.5.
+(An int here uses 4 bytes; a long long uses 8.)
+```
+
+`main.c` handles the input and output and is finished. Your work is the four functions in `ages.c`, whose promises are in `ages.h`.
+
+## Before you start
+In the container terminal:
+```
+cd labs/L01-greeting
+make
+```
+It builds, because the starter functions return placeholder values. `make test` fails until you write them.
+
+## Steps
+1. **`is_valid_age`:** return 1 for ages 0 through 150, otherwise 0. In C, a comparison like `age >= 0` already *is* 1 or 0, so this can be one line with `&&`.
+2. **`age_next_year`:** one line.
+3. **`seconds_lived`:** age × 365 × 24 × 60 × 60.
+   **Predict:** for age 70, does the answer fit in an `int`? The largest `int` is 2,147,483,647. Write your answer in `ANSWERS.md` before you code it.
+4. **`average_age`:** return the average with the fraction kept, and 0.0 if `count` is 0.
+   **Predict:** what does `73 / 2` give in C? What does `73 / 2.0` give?
+5. Run `make test` until you see `0 failures  OK`, then `make run` and try your own name and ages.
+
+## What `make test` checks
+Valid and invalid ages, next year's age, seconds for ages 1 and 20, and one average. The hidden tests check the boundaries (0, 150, 151), seconds for ages 70 and 150, an average with an odd total, and `count == 0`.
+
+If your `seconds_lived` overflows, `make test` may stop with a `runtime error: signed integer overflow` message. That's the UndefinedBehaviorSanitizer catching it. Read the line number it gives.
+
+## Want a start?
+For `seconds_lived`: the type of a multiplication is decided by its operands, *before* the result is stored. `age * 365` is `int * int`, so it's an `int`, even if you return it as a `long long`. Writing `365LL` (a `long long` literal) makes the multiplication `long long` from the first step.
+
+For `average_age`: `(double)total / count` converts `total` before dividing.
+
+## Stretch (optional)
+Add a function `int fits_in_int(long long x)` that returns 1 if `x` fits in an `int`. Use `INT_MIN` and `INT_MAX` from `<limits.h>`. Test it with `seconds_lived(68)` and `seconds_lived(69)`.
+
+## Predict-or-count question (20 points)
+In `ANSWERS.md`: predict three lines of output (integer division, division by `3.0`, and `sizeof`), run them, and explain the difference with the words *type* and *integer division*. Then answer the overflow question.
+
+## What to submit
+Run `make clean`, zip the `L01-greeting` folder, and upload it to the Lab 01 assignment in Canvas.
+
+## Documentation (30 points)
+Keep the file header. Above each function in `ages.c`, add a one-line comment that says how you avoided the type trap in it (or "no trap here" where there isn't one).
+
+## AI rule for this lab
+You may ask an AI to explain integer division or overflow; the code you submit must be code you wrote.

@@ -1,0 +1,11 @@
+# Build outputs: never commit these
+*.o
+*.bin
+*.plain
+*.dSYM/
+a.out
+summary.txt
+report.txt
+# Editors and systems
+.vscode/
+.DS_Store

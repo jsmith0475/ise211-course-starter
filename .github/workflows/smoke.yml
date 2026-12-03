@@ -1,0 +1,26 @@
+# Builds the course container and runs the setup check in both places students use it:
+# a laptop (VS Code puts the folder at /work) and GitHub Codespaces (/workspaces/<repo>).
+# A broken starter is caught here before a student opens it.
+name: smoke
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the course container
+        run: docker build -t ise211 .devcontainer
+      - name: Laptop layout (/work)
+        run: >
+          docker run --rm --cap-add=SYS_PTRACE --security-opt seccomp=unconfined
+          -v "$PWD":/work -w /work ise211 ise211-postcreate
+      - name: Codespaces layout (/workspaces/<repo>)
+        run: >
+          docker run --rm --cap-add=SYS_PTRACE --security-opt seccomp=unconfined
+          -v "$PWD":/workspaces/ise211-course-starter -w /workspaces/ise211-course-starter ise211
+          bash -c 'ise211-postcreate && test -L /work && cd /work/labs/L01-greeting && make && make clean'
