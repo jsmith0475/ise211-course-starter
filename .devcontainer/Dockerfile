@@ -1,5 +1,5 @@
 # The ISE 211 Linux environment: the exact toolchain students will use.
-# gcc/g++, make, gdb, valgrind, cmake, clangd (editor diagnostics), git, python3, eza (a friendlier ls), fzf (fuzzy finder; Ctrl-R history, Ctrl-T files), tmux (split one terminal into panes), ping (network check).
+# gcc/g++, make, gdb, valgrind, cmake, clangd (editor diagnostics), git, python3, eza (a friendlier ls), fzf (fuzzy finder; Ctrl-R history, Ctrl-T files), tmux (split one terminal into panes), ping (network check), zip (to hand in a lab from Codespaces).
 # Used by .devcontainer/devcontainer.json (VS Code "Reopen in Container")
 # and by GitHub Codespaces. Build once; it is cached afterwards.
 FROM ubuntu:24.04
@@ -7,7 +7,7 @@ FROM ubuntu:24.04
 RUN echo 'path-include=/usr/share/doc/fzf/*' > /etc/dpkg/dpkg.cfg.d/zz-fzf-docs
 RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
         build-essential gdb valgrind cmake make git vim less \
-        clangd clang-format python3 python3-matplotlib ca-certificates eza fzf tmux iputils-ping \
+        clangd clang-format python3 python3-matplotlib ca-certificates eza fzf tmux iputils-ping zip unzip \
     && rm -rf /var/lib/apt/lists/*
 # gdb refuses to run as a non-owner on some mounts; make it quiet and useful.
 RUN printf 'set confirm off\nset pagination off\nset print pretty on\n' > /root/.gdbinit
