@@ -5,6 +5,12 @@
 ## What this lab is for
 The ideas: **reference** and **interface.** C++ keeps C's model of memory and adds tools that carry the bookkeeping for you. A `std::string` knows its own length and grows as needed; a reference (`std::string&`) lets a function change the caller's variable without pointer syntax. You'll port Lab 04 and see which of your old bugs can't happen anymore.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 12.1.2 References (pp. 368–371) and 12.1.4 to 12.1.5 (pp. 371–374): `std::string` and `std::vector`
+- 12.1.10 Spotting C habits in C++ (pp. 378–381) and 12.3.1 Mixed C and C++ idioms (pp. 386–387): what to look for in your port
+
 ## What you'll build
 The five functions in `names.h`, in `names.cpp`. The promises are the same as Lab 04 except that no function takes a buffer size, and there are two new ones: `to_upper` (changes the caller's string through a reference) and `sort_names` (sorts a `std::vector<std::string>`).
 

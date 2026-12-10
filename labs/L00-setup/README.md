@@ -5,6 +5,12 @@
 ## What this lab is for
 The idea: **debugging starts with the first line of the first error.** You'll set up the course container, build a program with `make`, fix two compile errors, and let a test find a bug the compiler can't see.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- Setting Up Your Workbench, "A first test: hello, and a planted bug" (pp. xxx–xxxii): the same idea as `average.c`, a bug that compiles and only a check can find
+- 1.1.3 The compile pipeline (pp. 7–9): what `make` does between your `.c` file and the program you run
+
 ## What you'll build
 Nothing new. You'll repair `average.c`, which has two compile errors and one bug.
 

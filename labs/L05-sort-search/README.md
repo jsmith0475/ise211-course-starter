@@ -5,6 +5,12 @@
 ## What this lab is for
 The idea: **growth of cost.** Two programs can give the same answer while one does a thousand times more work. You'll sort a roster with bubble sort, search it with binary search, and count every comparison, so you can predict the cost before you run it.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 3.1.8 Counting operations (pp. 72–75): how to count before you run
+- 10.1.2 Counting insertion sort (pp. 299–301) and 10.1.4 A logarithm is a count of halvings (p. 302). The book counts insertion sort; this lab counts bubble sort, with the same method
+
 ## What you'll build
 Four functions in `roster.c`:
 

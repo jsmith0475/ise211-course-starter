@@ -5,6 +5,12 @@
 ## What this lab is for
 The idea: **growth of cost.** You've counted operations since Lab 05. Today you check the counts against a stopwatch. When *n* doubles, work that grows like *n* takes twice as long, and work that grows like *n*² takes four times as long. If your measurements don't match your counts, one of them is wrong, and finding out which is the lab.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 10.2.1 to 10.2.2 (pp. 310–313): a timing harness and what the measurements say
+- 18.1.9 Designing a timing experiment (pp. 589–590), 8.1.9 Logarithms and the first log-log plot (pp. 239–243) and 10.3.3 Complexity claims with no measurement (p. 316)
+
 ## What you'll build
 Five short functions in `timing.cpp`:
 

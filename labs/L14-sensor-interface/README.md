@@ -5,6 +5,12 @@
 ## What this lab is for
 The idea: **modeling**, one step further. A greenhouse controller keeps one list of sensors of every kind. Code that walks the list should ask each sensor "are you in alarm?" and let the sensor's real kind answer. That's what `virtual` does. Done right, you can add a new kind of sensor without changing a line of the code that uses the list.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 15.1.2 to 15.1.4 (pp. 473–482): dynamic dispatch, abstract classes and virtual destructors
+- 15.2 Predict and check (pp. 486–488) and 15.3.1 Missing virtual destructors (p. 488): the bug in this lab's starter
+
 ## What you'll build
 - In `sensor.h` and `sensor.cpp`: make `Sensor` polymorphic (a virtual destructor, a virtual `describe`, pure virtual `kind` and `inAlarm`, and `override` on the derived versions), then add a third kind, `HumiditySensor`.
 - In `alarms.cpp`: `count_in_alarm` and `alarm_report`, which must not name any sensor kind.

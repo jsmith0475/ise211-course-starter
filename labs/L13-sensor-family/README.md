@@ -5,6 +5,12 @@
 ## What this lab is for
 The idea: **modeling.** Before code, a design: what are the parts, and how do they relate? A temperature sensor *is a* sensor; it has everything every sensor has, plus a maximum. Inheritance writes that "is a" into the code, so the shared part is written once.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 15.1.1 Inheritance and overriding (pp. 471–473)
+- 15.1.6 Composition and substitutability (pp. 484–486): is-a or has-a
+
 ## What you'll build
 The function bodies for three classes in `sensor.h` (the classes themselves are given):
 

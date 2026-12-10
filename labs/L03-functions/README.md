@@ -5,6 +5,12 @@
 ## What this lab is for
 The idea: **interface.** A header file is a list of promises: what each function does, not how. You'll move the decisions in your Lab 02 calculator into functions behind two headers, so each piece can be tested on its own and changed without touching the others.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 7.1.4 to 7.1.6 (pp. 196–204): declarations and definitions, headers and sources, and how separate files are compiled and linked
+- 7.3.1 to 7.3.2 (pp. 207–209): two header mistakes, a missing makefile dependency and a definition in a header
+
 ## What you'll build
 The same calculator, with the same output, in four files:
 

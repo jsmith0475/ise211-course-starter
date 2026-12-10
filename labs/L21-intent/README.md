@@ -5,6 +5,13 @@
 ## What this lab is for
 The ideas: **interface** and **unspecified cases.** Every lab so far gave you a header full of promises. This time you write them. A promise is precise enough when someone who has never seen this lab could build the class from your header, and your tests would catch them if they got it wrong. This is also the one lab (with the project) where **AI may write the implementation**, from your header and tests, with a log.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 11.1.1 to 11.1.3 (pp. 335–339): from a request to a contract (the book's word for a promise), with pre- and postconditions and invariants
+- 11.1.9 Tests as specification (pp. 343–346) and 11.3.3 Tests that test nothing (p. 350)
+- If AI writes your implementation: 10.4.2 Auditing what comes back (pp. 321–322). The course AI rule in this README still decides what you give the AI and what you log
+
 ## What you'll build
 A `RingBuffer`: the memory a sensor node keeps of its most recent readings. The names and types are fixed in `ring_buffer.h`. Here is what the greenhouse team asked for, in their words:
 

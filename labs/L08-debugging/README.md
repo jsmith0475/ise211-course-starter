@@ -5,6 +5,13 @@
 ## What this lab is for
 The idea: **debugging.** Debugging isn't staring at code until the bug appears. It's asking *what would show that I'm wrong?*, then checking. You'll find four bugs in code that compiles and prints believable numbers, with a failing test before each fix.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 6.1.8 Reading the reports line by line (pp. 169–171): how to read a sanitizer or Valgrind report from the top
+- Appendix D (pp. 697–705): the sanitizer, Valgrind and gdb card (also on the companion website's Toolkit page)
+- 3.2 Predict and check: a recursion in gdb (pp. 77–79): a worked gdb session
+
 ## What you'll build
 Nothing new. `readings.c` summarizes a day of greenhouse temperatures. Its header, `readings.h`, is correct. Its code has four bugs. Two given tests catch two of them. You'll write tests in `tests/test_mine.c` that catch the other two, then fix all four.
 

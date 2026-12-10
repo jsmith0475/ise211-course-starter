@@ -5,6 +5,12 @@
 ## What this lab is for
 The ideas: **ownership** and **invariant.** A class that holds heap memory owns it: it must release it exactly once, and a copy of the object must get its own copy of what's owned, not a second pointer to the same thing. C++ calls this the **rule of three**: a destructor, a copy constructor and a copy assignment, together.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 14.1.3 to 14.1.4 (pp. 437–441): the double free from the default copy, and the rule of three. The book goes on to the rule of five and copy-and-swap; this lab asks for the rule of three
+- 14.2.1 Construction and destruction order (pp. 450–452)
+
 ## What you'll build
 A `Shelf` with a fixed capacity that owns *copies* of the Books put on it (the `Book` from Lab 11 is given). `shelf.h` describes exactly who owns what. A static counter, `Shelf::liveBooks()`, tracks how many Books all the shelves own together, so the tests can tell a leak from a double delete.
 

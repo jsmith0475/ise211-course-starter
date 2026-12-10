@@ -5,6 +5,12 @@
 ## What this lab is for
 The ideas: **finite resource** and **unspecified cases.** A C string is an array of `char` that ends with `'\0'`. The array has a fixed size, and nothing stops your code from walking past it. You'll write five string functions by hand, keeping track of both the `'\0'` and the size every time.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 5.1.2 to 5.1.3 (pp. 126–128): strings, the terminator, and the traps in the string library you're writing by hand
+- 5.2 Predict and check (pp. 135–136) and 5.3.2 Off by one on the terminator (p. 137)
+
 ## What you'll build
 Five functions in `names.c`, with their promises in `names.h`:
 
