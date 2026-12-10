@@ -5,6 +5,12 @@
 ## What this lab is for
 The ideas: **ownership** and **growth of cost.** A linked list is a chain of heap nodes. Every node has exactly one owner (the list), and every pointer change has to keep the chain whole. You'll also see the trade a list makes: adding at either end is cheap, but finding the 500th reading means walking 500 nodes.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 8.1.6 to 8.1.8 (pp. 234–239): nodes and insertion, deletion and losing the head, and arrays compared with lists
+- 8.3.3 Losing the list head on delete (p. 247) and 6.1.6 Leaks and dangling pointers (pp. 166–168)
+
 ## What you'll build
 `ReadingList` in `reading_list.h`: push at the front and back (with a `tail_` pointer so the back is cheap), `contains`, `at`, `remove_first`, `insert_sorted`, `to_string`, and the destructor. The header states the ownership rule and the invariant; every function must leave the invariant true.
 

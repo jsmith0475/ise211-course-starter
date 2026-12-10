@@ -5,6 +5,13 @@
 ## What this lab is for
 The ideas: **ownership** and **finite resource.** Memory from `malloc` lives until someone frees it, exactly once. You'll build a series of readings that grows on the heap, decide who owns each block, and use the memory checker to prove nothing leaks.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 8.1.1 to 8.1.5 (pp. 227–234): size versus capacity, the cost of a growth step, doubling, and the leaked old buffer after `realloc`
+- 6.1.5 to 6.1.6 (pp. 164–168): one owner who frees, and what leaks and dangling pointers look like
+- 8.3.1 to 8.3.2 (pp. 245–247): growth by one, and leaking the old buffer
+
 ## What you'll build
 A `Series` (in `series.h`) holds a heap array of readings plus its `count` and `capacity`. When it's full, `series_add` doubles the capacity with `realloc`. Five functions in `series.c`: create, add, mean, max, destroy.
 

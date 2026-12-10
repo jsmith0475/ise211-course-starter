@@ -5,6 +5,12 @@
 ## What this lab is for
 The idea: **type.** Every value in C has a type, and the type decides what the value can hold and what an operation does to it. You'll write four small functions where choosing the wrong type gives a wrong answer that still compiles.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 1.1.5 to 1.1.8 (pp. 9–13): `sizeof`, two's complement, overflow and integer division, the four things this lab's functions get wrong on purpose
+- 1.2 Predict and check (pp. 17–19): more programs to predict before you run them
+
 ## What you'll build
 A program that asks for your first name, your age and a friend's age, then prints:
 

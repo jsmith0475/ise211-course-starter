@@ -5,6 +5,12 @@
 ## What this lab is for
 The idea: **trace control flow.** Before you run code with loops and branches, you should be able to say which lines run, in what order, and what they print. You'll finish a menu calculator and check it against exact transcripts of what it must print.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 3.1.1 to 3.1.2 (pp. 63–65): `if`, `else`, `switch` and the three loops
+- 3.3.1 The off-by-one count (pp. 79–80): the boundary mistake to look for in your history of five
+
 ## What you'll build
 A calculator that runs until the user enters 0. It remembers its last five results and can undo the most recent one.
 

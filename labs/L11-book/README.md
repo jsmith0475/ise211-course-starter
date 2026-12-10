@@ -5,6 +5,12 @@
 ## What this lab is for
 The idea: **invariant.** An invariant is something that must always be true: a price is never negative, a year is never in the future. In a class, the data is `private`, so the only way to change it is through the class's own functions. If every one of them guards the invariant, nothing anywhere in the program can break it.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 13.1.2 to 13.1.5 (pp. 404–410): invariants, constructors that establish them, members that preserve them, and `const` member functions
+- 13.2 Predict and check (pp. 414–417) and 13.3.3 Missing const, and constructors that skip the check (pp. 418–419)
+
 ## What you'll build
 The `Book` class in `book.h`. Its invariant is written at the top of the header. You'll write the constructor's checks, two guarded setters, `applyDiscount`, and `toString`.
 

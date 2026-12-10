@@ -5,6 +5,12 @@
 ## What this lab is for
 The ideas: **interface** and **growth of cost.** A stack is a promise (last in, first out) that can be kept in more than one way. Code written against the promise doesn't care which. You'll build a second stack behind the same interface, use it to check brackets, and build a queue that reuses a fixed array by wrapping around.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 11.1.7 to 11.1.8 (pp. 340–343): stack, queue and map as promises, and a queue spec in full, kept in a ring buffer
+- 16.1.4 Six containers, six memory layouts (pp. 512–515)
+
 ## What you'll build
 | Piece | File | Status |
 |---|---|---|

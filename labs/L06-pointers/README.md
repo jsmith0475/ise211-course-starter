@@ -5,6 +5,12 @@
 ## What this lab is for
 The idea: **reference.** A pointer isn't the value; it's the address where the value lives. Passing a pointer lets a function change the caller's variable, and walking a pointer through an array is how C sees an array underneath. You'll draw memory before you code it.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 4.1.3 to 4.1.6 (pp. 98–103): out-parameters and swap, pointer arithmetic, arrays and decay, and walking a pointer
+- 4.1.9 Reading memory in gdb (pp. 105–106) and 4.2 Predict and check (pp. 106–108): checking a memory diagram against the real addresses
+
 ## What you'll build
 Five functions in `pointers.c`:
 

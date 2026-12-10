@@ -5,6 +5,12 @@
 ## What this lab is for
 The idea: **interface.** A file format is a promise between two programs, and a pull request is a promise between two people. You'll read a sensor log in CSV form, decide what to do with the lines that break the format, and do the work in Git the way your project team will: on a branch, with a pull request your partner reviews.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 9.1.1 to 9.1.3 (pp. 263–265) and 9.3.1 Unchecked I/O (pp. 279–281): how reading a file fails, and checking every read. The book uses C's `stdio`; the failure cases are the same with C++ streams
+- 19.1.5 Branches, commits and diffs (pp. 617–619): branches and merges. The book writes it for a team of AI agents; the git steps are the same with a human partner
+
 ## What you'll build
 Two functions in `readings.cpp`:
 

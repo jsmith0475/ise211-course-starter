@@ -5,6 +5,13 @@
 ## What this lab is for
 The idea: **unspecified cases.** Real data has bad lines: a letter O typed for a zero, a reading of −12 from a broken probe, a number too big to store. A program has to decide what happens then, *on purpose*. You'll decide, say so in the code with exceptions, and keep one bad line from stopping a whole day's data.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 18.1.7 to 18.1.8 (pp. 585–589): `throw`, `try` and `catch`, and the basic and strong guarantees
+- 11.1.5 Error-reporting conventions (pp. 339–340): deciding how a function reports bad input
+- 5.1.5 Bounded functions (pp. 129–132): C's `strtol`, the same strict parsing problem that `parse_int` solves
+
 ## What you'll build
 Four functions in `readings.cpp`, with their promises in `readings.h`:
 

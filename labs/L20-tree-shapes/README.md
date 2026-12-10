@@ -5,6 +5,12 @@
 ## What this lab is for
 The ideas: **growth of cost** and **modeling.** The same keys inserted in a different order build a different tree. Sorted input, which is exactly what a sensor log with rising timestamps produces, builds a chain as slow as a list. You'll build three orders of the same keys and measure what each does to the tree's height and to the cost of a search.
 
+## In the book
+*AI Assisted C and C++ Programming*, course copy (PDF in Canvas; printed page numbers, add 37 in the PDF viewer). Read these when you get stuck, or before you start:
+
+- 17.1.5 Height and balance (pp. 551–553) and 17.1.8 Recursion depth on a degenerate tree (pp. 555–557)
+- 17.2 Predict and check (pp. 560–562) and 17.3.1 Unbalanced trees on sorted input (p. 562)
+
 ## What you'll build
 Five functions in `shapes.cpp` (your Lab 19 tree is given as `bst.cpp`):
 
