@@ -2,7 +2,7 @@
 
 **Name:**
 
-## Predict-or-count question (20 points)
+## Predict-or-count question (not scored in this lab)
 
 1. Which Lab 04 hidden tests (a word that doesn't fit, a buffer one too small, ...) can't fail in C++? Why not?
 
