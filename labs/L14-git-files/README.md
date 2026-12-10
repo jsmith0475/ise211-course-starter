@@ -25,10 +25,10 @@ Your GitHub account and the course organization invitation come first (see the S
 git config --global user.name "Your Name"
 git config --global user.email "you@uncw.edu"
 ```
-Your instructor creates a private repository for you and your lab partner, `ise211-lab11-<names>`. One of you clones it, copies this lab folder in, and makes the first commit:
+Your instructor creates a private repository for you and your lab partner, `ise211-lab14-<names>`. One of you clones it, copies this lab folder in, and makes the first commit:
 ```
-git clone https://github.com/<org>/ise211-lab11-<names>.git
-cd ise211-lab11-<names>
+git clone https://github.com/<org>/ise211-lab14-<names>.git
+cd ise211-lab14-<names>
 git add .
 git commit -m "Add Lab 14 starter"
 git push
