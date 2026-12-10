@@ -15,6 +15,10 @@ int Sensor::readings() const { return count_; }
 
 std::string Sensor::describe() const { return ""; }  // TODO
 
+// TODO(virtual) 3: delete these two bodies once kind and inAlarm are pure virtual.
+std::string Sensor::kind() const { return "sensor"; }
+bool Sensor::inAlarm() const { return false; }
+
 void Sensor::record(double value) {
     (void)value;  // TODO
 }
@@ -40,3 +44,9 @@ void SoilMoistureSensor::read(double percent) { (void)percent; }  // TODO
 bool SoilMoistureSensor::tooDry() const { return false; }  // TODO
 
 std::string SoilMoistureSensor::describe() const { return ""; }  // TODO
+
+// Given: each kind's name, and what "in alarm" means for it.
+std::string TemperatureSensor::kind() const { return "temperature"; }
+bool TemperatureSensor::inAlarm() const { return tooHot(); }
+std::string SoilMoistureSensor::kind() const { return "soil moisture"; }
+bool SoilMoistureSensor::inAlarm() const { return tooDry(); }

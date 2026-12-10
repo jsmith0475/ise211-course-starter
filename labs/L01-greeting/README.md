@@ -1,6 +1,6 @@
 # Lab 01: A Greeting with Types
 
-**Session 2 · Week 1 · Due before Session 3** · Points: 100 (tests 50, documentation 30, predict-or-count 20)
+**Session 2 · Week 1 · In-class lab: due by 11:59 PM on the day of Session 2** · Points: 100, from the tests only
 
 ## What this lab is for
 The idea: **type.** Every value in C has a type, and the type decides what the value can hold and what an operation does to it. You'll write four small functions where choosing the wrong type gives a wrong answer that still compiles.
@@ -53,13 +53,16 @@ For `average_age`: `(double)total / count` converts `total` before dividing.
 ## Stretch (optional)
 Add a function `int fits_in_int(long long x)` that returns 1 if `x` fits in an `int`. Use `INT_MIN` and `INT_MAX` from `<limits.h>`. Test it with `seconds_lived(68)` and `seconds_lived(69)`.
 
-## Predict-or-count question (20 points)
+## Predict-or-count question (not scored in this lab)
 In `ANSWERS.md`: predict three lines of output (integer division, division by `3.0`, and `sizeof`), run them, and explain the difference with the words *type* and *integer division*. Then answer the overflow question.
+
+## In-class lab
+This lab is meant to be finished in class. It's scored on the tests only (given and hidden, out of 100). The predict-or-count question and the comments below aren't scored here, but do them: they're how the idea sticks, and later labs score them.
 
 ## What to submit
 Run `make clean`, zip the `L01-greeting` folder, and upload it to the Lab 01 assignment in Canvas.
 
-## Documentation (30 points)
+## Documentation (not scored in this lab; keep the habit)
 Keep the file header. Above each function in `ages.c`, add a one-line comment that says how you avoided the type trap in it (or "no trap here" where there isn't one).
 
 ## AI rule for this lab

@@ -1,4 +1,4 @@
-// test_sensor.cpp: given tests for Lab 13.
+// test_sensor.cpp: given tests for Lab 13, Part 1 (and the Sensor& line, fixed in Part 2).
 #include <stdexcept>
 #include "jtest.h"
 #include "sensor.h"
@@ -16,6 +16,6 @@ int main() {
     CHECK(m.tooDry());
 
     const Sensor& s = t;
-    CHECK_EQ(s.describe(), std::string("T-01 at Bed 3"));   // Lab 13: no virtual yet
+    CHECK_EQ(s.describe(), std::string("T-01 at Bed 3 (temperature, max 35.0 C)"));   // passes after Part 2
     return JTEST_REPORT();
 }

@@ -1,6 +1,6 @@
 # Lab 08: Debugging a Sensor Log
 
-**Session 9 · Week 5 · Due before Session 10** · Points: 100 (tests 50, documentation 30, predict-or-count 20)
+**Session 9 · Week 5 · In-class lab: due by 11:59 PM on the day of Session 9** · Points: 100, from the tests only
 
 ## What this lab is for
 The idea: **debugging.** Debugging isn't staring at code until the bug appears. It's asking *what would show that I'm wrong?*, then checking. You'll find four bugs in code that compiles and prints believable numbers, with a failing test before each fix.
@@ -59,13 +59,16 @@ The two bugs the given tests miss are in `reading_max` and `copy_in_range`. For 
 ## Stretch (optional)
 `reading_mean` adds into an `int`. Write a test with readings large enough to overflow it, see UndefinedBehaviorSanitizer catch it, and fix it.
 
-## Predict-or-count question (20 points)
+## Predict-or-count question (not scored in this lab)
 The debugging log in `ANSWERS.md` (four rows, each with a hypothesis written *before* the check), plus one question: which of the four bugs would you never have found by running `make run` and looking at the output? Why?
+
+## In-class lab
+This lab is meant to be finished in class. It's scored on the tests only (given and hidden, out of 100). The predict-or-count question and the comments below aren't scored here, but do them: they're how the idea sticks, and later labs score them.
 
 ## What to submit
 `make clean`, zip `L08-debugging` (with your `tests/test_mine.c`), and upload it to the Lab 08 assignment in Canvas.
 
-## Documentation (30 points)
+## Documentation (not scored in this lab; keep the habit)
 Above each fix in `readings.c`, a comment naming the bug and why the old code was wrong. In `test_mine.c`, a comment above each test naming the bug it catches.
 
 ## AI rule for this lab

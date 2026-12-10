@@ -2,7 +2,7 @@
 
 **Name:**
 
-## Predict-or-count question (20 points)
+## Predict-or-count question (not scored in this lab)
 Write each prediction **before** you run the code. A wrong prediction loses nothing; a missing one does.
 
 ```c

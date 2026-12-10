@@ -2,7 +2,7 @@
 
 **Name:**
 
-## Predict-or-count question (20 points)
+## Predict-or-count question (not scored in this lab)
 Fill in one row per bug **as you work**. The hypothesis must come before the check.
 
 | # | Symptom (first FAIL or SUMMARY line) | Hypothesis ("I think ___ because ___") | Check (what you did, what you saw) | Fix (one line) | Proof (test name) |

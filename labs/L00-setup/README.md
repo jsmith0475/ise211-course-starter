@@ -1,6 +1,6 @@
 # Lab 00: Set Up and First Build
 
-**Session 1 · Week 1 · Due before Session 2** · Points: 100 (tests 50, documentation 30, predict-or-count 20)
+**Session 1 · Week 1 · In-class lab: due by 11:59 PM on the day of Session 1** · Points: 100, from the tests only
 
 ## What this lab is for
 The idea: **debugging starts with the first line of the first error.** You'll set up the course container, build a program with `make`, fix two compile errors, and let a test find a bug the compiler can't see.
@@ -57,13 +57,16 @@ The bug is about **type**. `total` is an `int`, and `3` is an `int`. What kind o
 ## Stretch (optional)
 Change `average3` back to the buggy version and try `average3(-1, -1, 0)`. Which way does C round a negative result: down, or toward zero?
 
-## Predict-or-count question (20 points)
+## Predict-or-count question (not scored in this lab)
 In `ANSWERS.md`, section 3: what did `average3(1, 2, 2)` return before your fix, and which idea explains it? Points are for a prediction written first and an explanation that names the idea; a wrong prediction loses nothing.
+
+## In-class lab
+This lab is meant to be finished in class. It's scored on the tests only (given and hidden, out of 100). The predict-or-count question and the comments below aren't scored here, but do them: they're how the idea sticks, and later labs score them.
 
 ## What to submit
 Zip the `L00-setup` folder (`average.c` and `ANSWERS.md` are what matter) and upload it to the Lab 00 assignment in Canvas. Run `make clean` first so the zip is small.
 
-## Documentation (30 points)
+## Documentation (not scored in this lab; keep the habit)
 Keep the file header in `average.c`, and add one comment above each fix saying what was wrong. A comment says *why*, not *what*: "3.0 makes the division a double," not "divide by 3.0."
 
 ## AI rule for this lab

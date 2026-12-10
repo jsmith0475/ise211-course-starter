@@ -40,17 +40,14 @@ Each lab's `README.md` is its handout: what to build, the steps, what the tests 
 | `L10-exceptions` | 11 | Bad input and exceptions |
 | `L11-book` | 12 | A class that guards its invariant |
 | `L12-shelf` | 13 | The rule of three |
-| `L13-sensor-family` | 15 | Inheritance |
-| `L14-sensor-interface` | 16 | Virtual functions |
-| `L15-git-files` | 19 | Git, pull requests and file streams |
-| `L16-stack-queue` | 20 | Stacks and queues behind one interface |
-| `L17-linked-list` | 21 | A linked list that owns its nodes |
-| `L18-timing` | 22 | Counting versus measuring |
-| `L19-bst` | 23 | A binary search tree |
-| `L20-tree-shapes` | 24 | How input order shapes a tree |
-| `L21-intent` | 25 | Writing the header and tests yourself |
+| `L13-sensor-family` | 15–16 | Inheritance, then virtual functions (two parts) |
+| `L14-git-files` | 19 | Git, pull requests and file streams |
+| `L15-stack-queue` | 20 | Stacks and queues behind one interface |
+| `L16-linked-list` | 21 | A linked list that owns its nodes |
+| `L17-bst` | 23 | A binary search tree |
+| `L18-tree-shapes` | 24 | How input order shapes a tree |
 
-The labs are numbered in the order you'll do them, Lab 00 to Lab 21.
+The labs are numbered in the order you'll do them, Lab 00 to Lab 18. Sessions 22 and 25 have no lab to take home: Session 22 is an in-class timing study, and Session 25's work goes into your team's project.
 
 ## What's in `common/`
 - `course.mk`: the build rules every lab's `Makefile` includes. Every warning is an error (`-Werror`): a warning is the compiler pointing at a bug it can see.
@@ -59,4 +56,4 @@ The labs are numbered in the order you'll do them, Lab 00 to Lab 21.
 - `cheat-sheet.md`: C, C++, make, test, gdb and Git syntax on two pages. Allowed in solo labs.
 
 ## AI in this course
-You may use AI to learn all term: to explain a concept or an error message, or to quiz you. Code you submit must be code you wrote, except where an assignment says otherwise (Lab 21 and the project). Never on solo labs, the midterm or orals. You must be able to explain every line you submit. Each lab's README ends with its own one-line rule.
+You may use AI to learn all term: to explain a concept or an error message, or to quiz you. Code you submit must be code you wrote, except where an assignment says otherwise (the project, from Session 25). Never on solo labs, the midterm or orals. You must be able to explain every line you submit. Each lab's README ends with its own one-line rule.
